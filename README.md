@@ -4,7 +4,7 @@
 
 I build FiveM resources in **Lua** and developer tools in **Python** and **JavaScript**, focused on live systems, security and automation.
 
-FiveM work: **Avrex** · **Godeyes** · **Odéon**
+FiveM work: **Avrex** · **Godeyes** · **Odéon** · **Rivoli RP**
 
 Open source: [hookperch](https://github.com/0qjr/hookperch) · [outagebell](https://github.com/0qjr/outagebell) · [leakhalt](https://github.com/0qjr/leakhalt) · [styleloupe](https://github.com/0qjr/styleloupe)
 
